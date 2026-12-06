@@ -2,7 +2,7 @@
 
 Voice & Gesture Emergency Reporting System
 
-**SafeHaven** is an inclusive, offline-first web application designed to empower individuals to report emergencies instantly, overcoming barriers of language, literacy, and ability. It enables reporting through intuitive voice commands and real-time American Sign Language (ASL) fingerspelling recognition, ensuring help is accessible to everyone.
+**SafeHaven** is an inclusive web application designed to empower individuals to report emergencies instantly, overcoming barriers of language, literacy, and ability. It enables reporting through intuitive voice commands and real-time American Sign Language (ASL) fingerspelling recognition, ensuring help is accessible to everyone.
 
 **Built for a 18-Hour Hackathon.**
 
@@ -12,7 +12,6 @@ Voice & Gesture Emergency Reporting System
     -   **Voice Input**: Speak your emergency. The app transcribes your speech and detects critical keywords to trigger the appropriate response.
     -   **Gesture Input**: Use your webcam to fingerspell words in ASL (A-Z). The app recognizes letters in real-time to form your message (e.g., "H-E-L-P").
 -   **SOS with Location**: With one click, simulate sending your GPS coordinates to emergency contacts. *(Note: Full SMS functionality requires a backend service like Twilio).*
--   **Offline-First Design**: Core functionality remains available even without an internet connection. The AI model and app shell are cached for offline use.
 -   **Instant Guidance**: Automatically displays relevant local emergency helpline numbers and resources based on the content of your report.
 -   **Accessible & Inclusive**: Designed with a11y best practices to serve users with diverse abilities and needs.
 
@@ -20,11 +19,10 @@ Voice & Gesture Emergency Reporting System
 
 -   **Frontend Framework**: React 18 + TypeScript
 -   **Build Tool**: Vite
--   **AI/ML**: TensorFlow.js for in-browser gesture recognition
+-   **AI/ML**: MediaPipe Hands for in-browser hand tracking and ASL fingerspelling recognition
 -   **Voice Processing**: Web Speech API
 -   **Styling**: Tailwind CSS
 -   **Icons**: Lucide React
--   **Offline Capability**: Vite PWA Plugin (Service Worker)
 
 ## Getting Started
 
